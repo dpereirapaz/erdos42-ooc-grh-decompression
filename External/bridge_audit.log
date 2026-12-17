@@ -1,0 +1,4 @@
+'LLS.leastNonresidueBelowLogSq_of_GRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BridgeCheck.lls_iff_pilot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BridgeCheck.grh_hyp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BridgeCheck.rh_theorem3_implies_pilot' depends on axioms: [propext, Classical.choice, Quot.sound]

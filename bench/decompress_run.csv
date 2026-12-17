@@ -1,0 +1,13 @@
+crosscheck p=17,z_verificado=3,z_rapido=3,coinciden=16/16
+crosscheck p=97,z_verificado=5,z_rapido=5,coinciden=96/96
+crosscheck p=257,z_verificado=3,z_rapido=3,coinciden=256/256
+crosscheck p=7681,z_verificado=13,z_rapido=13,coinciden=7680/7680
+crosscheck p=12289,z_verificado=11,z_rapido=11,coinciden=12288/12288
+P-256,S=1,n_p=3,presupuesto=32041,raiz_ok=true,coincide_Gy=true
+P-256,aleatorios_validos=100,descomprimidos_ok=100
+secp256k1,S=1,n_p=3,presupuesto=32041,raiz_ok=true,coincide_Gy=true
+secp256k1,aleatorios_validos=106,descomprimidos_ok=106
+P-384,S=1,n_p=19,presupuesto=72361,raiz_ok=true,coincide_Gy=true
+P-384,aleatorios_validos=98,descomprimidos_ok=98
+Wei25519,S=2,n_p=2,presupuesto=31684,raiz_ok=true,coincide_Gy=true
+Wei25519,aleatorios_validos=97,descomprimidos_ok=97

@@ -1,0 +1,415 @@
+{
+ "opcion1_sidon": [
+  {
+   "N": 100,
+   "tipo_A": "mian-chowla",
+   "tam_A": 11,
+   "sqrtN": 10.0,
+   "tam_B_greedy": 4,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.0,
+   "B_ejemplo": [
+    1,
+    23,
+    48,
+    82
+   ]
+  },
+  {
+   "N": 100,
+   "tipo_A": "aleatorio",
+   "tam_A": 11,
+   "sqrtN": 10.0,
+   "tam_B_greedy": 5,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.0,
+   "B_ejemplo": [
+    9,
+    41,
+    61,
+    67,
+    95
+   ]
+  },
+  {
+   "N": 200,
+   "tipo_A": "mian-chowla",
+   "tam_A": 14,
+   "sqrtN": 14.1,
+   "tam_B_greedy": 6,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.01,
+   "B_ejemplo": [
+    5,
+    52,
+    91,
+    113,
+    146,
+    200
+   ]
+  },
+  {
+   "N": 200,
+   "tipo_A": "aleatorio",
+   "tam_A": 13,
+   "sqrtN": 14.1,
+   "tam_B_greedy": 7,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.01,
+   "B_ejemplo": [
+    1,
+    4,
+    29,
+    68,
+    80,
+    173,
+    177
+   ]
+  },
+  {
+   "N": 500,
+   "tipo_A": "mian-chowla",
+   "tam_A": 20,
+   "sqrtN": 22.4,
+   "tam_B_greedy": 9,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.03,
+   "B_ejemplo": [
+    1,
+    29,
+    62,
+    101,
+    195,
+    244,
+    319,
+    406,
+    469
+   ]
+  },
+  {
+   "N": 500,
+   "tipo_A": "aleatorio",
+   "tam_A": 18,
+   "sqrtN": 22.4,
+   "tam_B_greedy": 10,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.03,
+   "B_ejemplo": [
+    1,
+    3,
+    10,
+    23,
+    66,
+    154,
+    290,
+    329,
+    403,
+    500
+   ]
+  },
+  {
+   "N": 1000,
+   "tipo_A": "mian-chowla",
+   "tam_A": 27,
+   "sqrtN": 31.6,
+   "tam_B_greedy": 10,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.06,
+   "B_ejemplo": [
+    1,
+    34,
+    73,
+    134,
+    209,
+    300,
+    399,
+    542,
+    718,
+    838
+   ]
+  },
+  {
+   "N": 1000,
+   "tipo_A": "aleatorio",
+   "tam_A": 25,
+   "sqrtN": 31.6,
+   "tam_B_greedy": 12,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.07,
+   "B_ejemplo": [
+    1,
+    2,
+    15,
+    32,
+    36,
+    152,
+    235,
+    291,
+    478,
+    497,
+    536,
+    765
+   ]
+  },
+  {
+   "N": 2000,
+   "tipo_A": "mian-chowla",
+   "tam_A": 35,
+   "sqrtN": 44.7,
+   "tam_B_greedy": 13,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.05,
+   "B_ejemplo": [
+    1,
+    34,
+    73,
+    164,
+    300,
+    363,
+    579,
+    787,
+    971,
+    1218,
+    1317,
+    1636
+   ]
+  },
+  {
+   "N": 2000,
+   "tipo_A": "aleatorio",
+   "tam_A": 33,
+   "sqrtN": 44.7,
+   "tam_B_greedy": 17,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.05,
+   "B_ejemplo": [
+    1,
+    2,
+    17,
+    37,
+    66,
+    113,
+    170,
+    344,
+    416,
+    504,
+    628,
+    834
+   ]
+  },
+  {
+   "N": 5000,
+   "tipo_A": "mian-chowla",
+   "tam_A": 50,
+   "sqrtN": 70.7,
+   "tam_B_greedy": 20,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.15,
+   "B_ejemplo": [
+    1,
+    34,
+    89,
+    306,
+    432,
+    552,
+    722,
+    888,
+    1130,
+    1475,
+    1754,
+    2271
+   ]
+  },
+  {
+   "N": 5000,
+   "tipo_A": "aleatorio",
+   "tam_A": 45,
+   "sqrtN": 70.7,
+   "tam_B_greedy": 27,
+   "cota_teorica_orden": NaN,
+   "max_corr_cruzada": 1,
+   "max_autocorr_B": 1,
+   "segundos": 0.21,
+   "B_ejemplo": [
+    1,
+    2,
+    4,
+    9,
+    36,
+    59,
+    99,
+    172,
+    311,
+    484,
+    682,
+    1249
+   ]
+  }
+ ],
+ "opcion3_curvas": [
+  {
+   "primo": "P-256 (NIST)",
+   "bits": 256,
+   "p_mod_8": 7,
+   "n_p": 3,
+   "presupuesto_LLS": 31486,
+   "holgura": 10495.3
+  },
+  {
+   "primo": "secp256k1 (Bitcoin)",
+   "bits": 256,
+   "p_mod_8": 7,
+   "n_p": 3,
+   "presupuesto_LLS": 31486,
+   "holgura": 10495.3
+  },
+  {
+   "primo": "Curve25519 / Ed25519",
+   "bits": 255,
+   "p_mod_8": 5,
+   "n_p": 2,
+   "presupuesto_LLS": 31241,
+   "holgura": 15620.5
+  },
+  {
+   "primo": "P-384 (NIST)",
+   "bits": 384,
+   "p_mod_8": 7,
+   "n_p": 19,
+   "presupuesto_LLS": 70845,
+   "holgura": 3728.7
+  },
+  {
+   "primo": "P-521 (NIST)",
+   "bits": 521,
+   "p_mod_8": 7,
+   "n_p": 3,
+   "presupuesto_LLS": 130414,
+   "holgura": 43471.3
+  },
+  {
+   "primo": "BN254 (base)",
+   "bits": 254,
+   "p_mod_8": 7,
+   "n_p": 3,
+   "presupuesto_LLS": 30898,
+   "holgura": 10299.3
+  },
+  {
+   "primo": "BLS12-381 (base)",
+   "bits": 381,
+   "p_mod_8": 3,
+   "n_p": 2,
+   "presupuesto_LLS": 69633,
+   "holgura": 34816.5
+  },
+  {
+   "primo": "Goldilocks (2^64-2^32+1)",
+   "bits": 64,
+   "p_mod_8": 1,
+   "n_p": 7,
+   "presupuesto_LLS": 1967,
+   "holgura": 281.0
+  },
+  {
+   "primo": "BabyBear (15·2^27+1)",
+   "bits": 31,
+   "p_mod_8": 1,
+   "n_p": 11,
+   "presupuesto_LLS": 458,
+   "holgura": 41.6
+  },
+  {
+   "primo": "Mersenne-31 (2^31-1)",
+   "bits": 31,
+   "p_mod_8": 7,
+   "n_p": 3,
+   "presupuesto_LLS": 461,
+   "holgura": 153.7
+  }
+ ],
+ "opcion3_aleatorios_256b": {
+  "muestras": 2000,
+  "histograma": {
+   "2": 989,
+   "3": 523,
+   "5": 270,
+   "7": 111,
+   "11": 50,
+   "13": 23,
+   "17": 20,
+   "19": 9,
+   "23": 3,
+   "29": 1,
+   "41": 1
+  },
+  "peor_n_p": 41,
+  "presupuesto_LLS": 31486
+ },
+ "opcion3_ntt": [
+  {
+   "k": 10,
+   "menor_primo": 12289,
+   "bits": 14,
+   "cota_BS_bits": 26.6
+  },
+  {
+   "k": 12,
+   "menor_primo": 12289,
+   "bits": 14,
+   "cota_BS_bits": 31.1
+  },
+  {
+   "k": 16,
+   "menor_primo": 65537,
+   "bits": 17,
+   "cota_BS_bits": 39.9
+  },
+  {
+   "k": 20,
+   "menor_primo": 7340033,
+   "bits": 23,
+   "cota_BS_bits": 48.6
+  },
+  {
+   "k": 24,
+   "menor_primo": 167772161,
+   "bits": 28,
+   "cota_BS_bits": 57.1
+  },
+  {
+   "k": 28,
+   "menor_primo": 3221225473,
+   "bits": 32,
+   "cota_BS_bits": 65.6
+  },
+  {
+   "k": 32,
+   "menor_primo": 77309411329,
+   "bits": 37,
+   "cota_BS_bits": 73.9
+  }
+ ]
+}

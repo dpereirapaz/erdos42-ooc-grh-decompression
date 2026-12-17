@@ -1,0 +1,185 @@
+[
+ {
+  "n": 127,
+  "w": 3,
+  "cota_johnson": 21,
+  "usuarios_greedy": 19,
+  "eficiencia": 0.9,
+  "autocorr_ok": true,
+  "corrcruzada_ok": true,
+  "ejemplo": [
+   [
+    0,
+    26,
+    36
+   ],
+   [
+    0,
+    13,
+    15
+   ],
+   [
+    0,
+    6,
+    71
+   ]
+  ]
+ },
+ {
+  "n": 255,
+  "w": 4,
+  "cota_johnson": 21,
+  "usuarios_greedy": 19,
+  "eficiencia": 0.9,
+  "autocorr_ok": true,
+  "corrcruzada_ok": true,
+  "ejemplo": [
+   [
+    0,
+    46,
+    53,
+    232
+   ],
+   [
+    0,
+    170,
+    184,
+    199
+   ],
+   [
+    0,
+    3,
+    37,
+    198
+   ]
+  ]
+ },
+ {
+  "n": 511,
+  "w": 4,
+  "cota_johnson": 42,
+  "usuarios_greedy": 39,
+  "eficiencia": 0.93,
+  "autocorr_ok": true,
+  "corrcruzada_ok": true,
+  "ejemplo": [
+   [
+    0,
+    56,
+    232,
+    440
+   ],
+   [
+    0,
+    437,
+    449,
+    502
+   ],
+   [
+    0,
+    77,
+    238,
+    264
+   ]
+  ]
+ },
+ {
+  "n": 1023,
+  "w": 5,
+  "cota_johnson": 51,
+  "usuarios_greedy": 44,
+  "eficiencia": 0.86,
+  "autocorr_ok": true,
+  "corrcruzada_ok": true,
+  "ejemplo": [
+   [
+    0,
+    41,
+    149,
+    602,
+    708
+   ],
+   [
+    0,
+    168,
+    551,
+    604,
+    953
+   ],
+   [
+    0,
+    364,
+    369,
+    500,
+    910
+   ]
+  ]
+ },
+ {
+  "n": 2047,
+  "w": 5,
+  "cota_johnson": 102,
+  "usuarios_greedy": 93,
+  "eficiencia": 0.91,
+  "autocorr_ok": true,
+  "corrcruzada_ok": true,
+  "ejemplo": [
+   [
+    0,
+    417,
+    932,
+    1220,
+    1424
+   ],
+   [
+    0,
+    867,
+    966,
+    1504,
+    1559
+   ],
+   [
+    0,
+    246,
+    283,
+    1431,
+    1505
+   ]
+  ]
+ },
+ {
+  "n": 4095,
+  "w": 6,
+  "cota_johnson": 136,
+  "usuarios_greedy": 123,
+  "eficiencia": 0.9,
+  "autocorr_ok": true,
+  "corrcruzada_ok": true,
+  "ejemplo": [
+   [
+    0,
+    13,
+    795,
+    1617,
+    2670,
+    3461
+   ],
+   [
+    0,
+    1049,
+    1344,
+    2179,
+    2267,
+    2493
+   ],
+   [
+    0,
+    1328,
+    1548,
+    2200,
+    2216,
+    2490
+   ]
+  ]
+ }
+]
